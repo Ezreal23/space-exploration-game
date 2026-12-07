@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Drift — a deep-space survey flight</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070d; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; object-fit: contain; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1200" height="750" aria-label="Starfall Drift: fly a survey cutter, scan five sites and dock home before the clock runs out"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/site-catalog.js"></script>
+<script src="./src/seeded-system.js"></script>
+<script src="./src/ship-motion.js"></script>
+<script src="./src/echo-scan.js"></script>
+<script src="./src/expedition.js"></script>
+<script src="./src/signal-synth.js"></script>
+<script src="./src/pilot-input.js"></script>
+<script src="./src/draw-flight-chart.js"></script>
+<script src="./src/draw-cockpit.js"></script>
+<script src="./src/replay-flight.js"></script>
+<script src="./src/boot-flight.js"></script>
+</body>
+</html>
